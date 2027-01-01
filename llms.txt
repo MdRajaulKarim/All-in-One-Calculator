@@ -1,0 +1,46 @@
+# All in One Calculator
+
+> All in one calculator that adds mixed units, money, time and dates. Standard, scientific, graphing, programmer, processor and date modes with 13 unit converters. Made by IndiProtoHub LLP.
+
+Site: https://mdrajaulkarim.github.io/All-in-One-Calculator/
+Last updated: 2026-12-31
+
+Each tool has its own page with instructions, a table of worked values and answers to common questions.
+
+## Calculators
+
+- [Smart add: mixed units, money, time and dates in one sum](https://mdrajaulkarim.github.io/All-in-One-Calculator/smart-add/): Type a sum in plain words: mixed units, money, durations or a date plus days.
+- [Standard calculator](https://mdrajaulkarim.github.io/All-in-One-Calculator/standard-calculator/): Everyday calculator with memory, percent, square root and history.
+- [Scientific calculator](https://mdrajaulkarim.github.io/All-in-One-Calculator/scientific-calculator/): Trigonometry in degrees, radians or gradians with logs, powers, roots and factorials.
+- [Graphing calculator](https://mdrajaulkarim.github.io/All-in-One-Calculator/graphing-calculator/): Plot up to six functions, zoom in, trace and see where they cross the axes.
+- [Programmer calculator](https://mdrajaulkarim.github.io/All-in-One-Calculator/programmer-calculator/): HEX, DEC, OCT and BIN with bitwise operations and 8 to 64-bit words.
+- [8085, 8086 and Z80 flag calculator](https://mdrajaulkarim.github.io/All-in-One-Calculator/8085-8086-z80-flag-calculator/): Hex, decimal, binary, octal and BCD conversion with a tap to flip bit strip, plus instruction results and flags for the 8085, 8086, Z80 and a generic CPU with a bit by bit carry view.
+- [Date calculator: days between dates](https://mdrajaulkarim.github.io/All-in-One-Calculator/date-calculator/): Days, weeks, months and years between dates plus working days and date maths.
+
+## Converters
+
+- [Currency converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/currency-converter/): Live exchange rates online and rates you can edit offline.
+- [Volume converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/volume-converter/): Millilitres, litres, cubic metres, spoons, cups, pints and US or UK gallons.
+- [Length converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/length-converter/): Metric and imperial lengths from nanometres to light years.
+- [Weight and mass converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/weight-converter/): Grams to tonnes, pounds, ounces, stone, carats, tola and quintal.
+- [Temperature converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/temperature-converter/): Celsius, Fahrenheit, Kelvin and Rankine with the formula for each.
+- [Energy converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/energy-converter/): Joules, calories, kWh, BTU, foot-pounds and electron volts.
+- [Area converter with Assam bigha, katha and lessa](https://mdrajaulkarim.github.io/All-in-One-Calculator/area-converter/): Square metres, square feet, acres and hectares plus Assam bigha, katha and lessa.
+- [Speed converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/speed-converter/): km/h, mph, metres per second, feet per second, knots and Mach.
+- [Time converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/time-converter/): Microseconds to centuries, with a days, hours, minutes and seconds breakdown.
+- [Power converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/power-converter/): Watts, kilowatts, megawatts, mechanical and metric horsepower.
+- [Data size converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/data-converter/): Bits, bytes and every size up to petabytes, decimal and binary.
+- [Pressure converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/pressure-converter/): Pascals, bar, psi, atmospheres, mmHg, inHg and torr.
+- [Angle converter](https://mdrajaulkarim.github.io/All-in-One-Calculator/angle-converter/): Degrees, radians, gradians, arcminutes, arcseconds and turns.
+
+## Common questions
+
+- Can it multiply or divide values that have units? Yes. Type a sum such as (40 ft + 8 in) / 3 in Smart add, or chain + − × and ÷ in a converter's Calculate tab. Multiply or divide by a plain number such as 20 USD × 3. Dividing a length by a length gives a plain ratio.
+- Does it work without internet? Yes. Once the page has loaded it keeps working offline. Settings, history and your work stay saved in the browser.
+- Where are my settings and history kept? Only in your own browser. You can clear them at any time with "Delete all saved data" in Settings.
+
+## Optional
+
+- [Full text of every guide](https://mdrajaulkarim.github.io/All-in-One-Calculator/llms-full.txt): all instructions, tables and answers in one file.
+
+© 2027 All copyright belongs to IndiProtoHub LLP

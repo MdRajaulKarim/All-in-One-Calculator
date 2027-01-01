@@ -1,0 +1,649 @@
+# All in One Calculator
+
+> All in one calculator that adds mixed units, money, time and dates. Standard, scientific, graphing, programmer, processor and date modes with 13 unit converters. Made by IndiProtoHub LLP.
+
+## All in One Calculator: units, dates, money and more
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/
+
+All in One Calculator adds anything. Mix feet with centimetres, rupees with dollars, hours with minutes or a date with a number of days and get one answer in the unit you want. It also has every mode of a desktop calculator and 13 unit converters that run in your browser.
+
+Examples you can type into Smart add:
+- 5 ft + 30 cm + 2 in = 6.150919 ft (6 ft 1.81 in)
+- (40 ft + 8 in) / 3 = 13.555556 ft (13 ft 6.67 in)
+- 2 kg + 350 g − 8 oz in lb = 4.680863 lb
+- 3 h 20 min + 45 min + 90 s = 4.108333 h (4 h 6 min 30 s)
+- 2026-01-31 + 1 month = Saturday, 28 February 2026
+- from 1 jan 2026 to 25 dec 2026 = 358 days
+- 1.5 GB + 700 MB in MB = 2,200 MB
+- 2(3+4)^2 − √81 = 89
+- 20 °C + 9 °F = 25 °C
+- 1 acre in bigha = 3.025 bigha
+
+### Can it multiply or divide values that have units?
+Yes. Type a sum such as (40 ft + 8 in) / 3 in Smart add, or chain + − × and ÷ in a converter's Calculate tab. Multiply or divide by a plain number such as 20 USD × 3. Dividing a length by a length gives a plain ratio.
+
+### Does it work without internet?
+Yes. Once the page has loaded it keeps working offline. Settings, history and your work stay saved in the browser.
+
+### Where are my settings and history kept?
+Only in your own browser. You can clear them at any time with "Delete all saved data" in Settings.
+
+## Smart add: mixed units, money, time and dates in one sum
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/smart-add/
+
+Smart add works out sums typed in plain words. Mix units of the same kind, such as feet with centimetres or hours with minutes, and it gives one answer in the unit you want. It also takes brackets, × and ÷.
+
+How to use it:
+1. Type the sum, for example 5 ft + 30 cm + 2 in.
+2. Use brackets, × and ÷ when you need them, for example (40 ft + 8 in) / 3.
+3. To choose the unit of the answer, end with "in km", "to lb" or "as hours".
+4. For dates, type a date plus or minus days, weeks, months, years or business days.
+5. Tap any unit under the answer to switch to it.
+
+Examples you can type into Smart add:
+- 5 ft + 30 cm + 2 in = 6.150919 ft (6 ft 1.81 in)
+- (40 ft + 8 in) / 3 = 13.555556 ft (13 ft 6.67 in)
+- 2 kg + 350 g − 8 oz in lb = 4.680863 lb
+- 3 h 20 min + 45 min + 90 s = 4.108333 h (4 h 6 min 30 s)
+- 2026-01-31 + 1 month = Saturday, 28 February 2026
+- from 1 jan 2026 to 25 dec 2026 = 358 days
+- 1.5 GB + 700 MB in MB = 2,200 MB
+- 2(3+4)^2 − √81 = 89
+- 20 °C + 9 °F = 25 °C
+- 1 acre in bigha = 3.025 bigha
+
+### How do I add lengths in different units like feet and centimetres?
+Type the sum in Smart add, for example 5 ft + 30 cm + 2 in, which gives 187.48 cm. You can also use the Calculate tab in the Length converter. The answer shows in the unit you choose with a feet and inches breakdown.
+
+### Can I use brackets, multiply or divide with units?
+Yes. (40 ft + 8 in) / 3 gives 13.555556 ft, which is 13 ft 6.67 in. Multiply or divide by a plain number. Dividing one length by another gives a plain ratio, so 10 ft / 2 ft is 5.
+
+### How do I add hours, minutes and seconds?
+Type them with their units, for example 3 h 20 min + 45 min + 90 s. The answer is 4 h 6 min 30 s.
+
+### What happens when I add two temperatures?
+The first value is a reading and the rest are changes. So 20 °C + 9 °F means 20 °C made 9 Fahrenheit degrees warmer, which gives 25 °C.
+
+## Standard calculator
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/standard-calculator/
+
+A standard calculator for everyday sums. It adds, subtracts, multiplies and divides from left to right, and has percent, square root, memory keys and a history you can reuse.
+
+How to use it:
+1. Tap the keys or type on your keyboard.
+2. Press = or Enter for the answer. Press it again to repeat the last step.
+3. Tap a line in the history to use that answer again.
+
+Percent key examples:
+- 200 + 10 % = 220
+- 200 − 10 % = 180
+- 200 × 10 % = 20
+- 200 ÷ 10 % = 2,000
+
+### How does the percent key work?
+After + or − it takes a percent of the first number, so 200 + 10 % gives 220. After × or ÷ it turns the number into a fraction, so 200 × 10 % gives 20.
+
+### What do MC, MR, M+, M− and MS mean?
+MS saves the number on the display to memory. MR brings it back. M+ adds the display to memory and M− takes it away. MC clears the memory.
+
+### Does it follow the order of operations?
+No. Like most basic calculators it works from left to right, so 2 + 3 × 4 gives 20. The scientific calculator does multiplication first and gives 14.
+
+## Scientific calculator
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/scientific-calculator/
+
+This scientific calculator reads a whole expression, follows the order of operations and shows the answer while you type. It covers trigonometry, logarithms, powers, roots, factorials and combinations.
+
+How to use it:
+1. Type or tap the whole expression, for example 2(3+4)^2 − √81.
+2. Tap DEG to switch between degrees, radians and gradians.
+3. Tap 2nd for inverse functions, cubes, cube roots and nCr, and hyp for hyperbolic functions.
+4. Press = to keep the answer and add it to the history.
+
+Examples (angles in degrees):
+- sin 30 = 0.5
+- cos 60 = 0.5
+- tan 45 = 1
+- log 1000 = 3
+- ln ℯ = 1
+- 2^10 = 1,024
+- √81 = 9
+- 12! = 47,90,01,600
+- ncr(5,2) = 10
+- 2(3+4)^2 − √81 = 89
+
+### How do I switch between degrees and radians?
+Tap the DEG button above the keys. It changes to RAD, then GRAD, then back to DEG. Every sin, cos and tan uses the unit shown there.
+
+### Which functions does it have?
+sin, cos, tan, sec, csc and cot with their inverses and hyperbolic forms, ln, log, log₂, powers, square and cube roots, any other root, factorials, nCr, absolute value, floor, ceiling, mod and random numbers.
+
+### Why is tan 90° undefined?
+tan is sin divided by cos, and cos 90° is 0. Dividing by zero has no answer, so the calculator says the result is undefined.
+
+## Graphing calculator
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/graphing-calculator/
+
+Type a function of x and this graphing calculator draws it straight away. It plots up to six functions together and lists where each one crosses the axes in the part you can see.
+
+How to use it:
+1. Type a function such as sin(x) or x^2/4 − 2 in a y = box.
+2. Drag the graph to move it. Scroll or pinch to zoom.
+3. Point at the graph to trace the value of every function at that x.
+4. Tap a coloured dot to hide or show its function.
+
+### How do I find where a function crosses the x-axis?
+Plot it and look at "Key points in view". It lists the x values where the curve crosses the x-axis and the point where it crosses the y-axis. Zoom out if a crossing is off the screen.
+
+### How many functions can I plot at once?
+Up to six. Each one has its own colour and can be hidden without deleting it.
+
+### Does the graph use degrees or radians?
+Radians, which is the usual choice for graphs. One full wave of sin(x) is 2π wide, about 6.283.
+
+## Programmer calculator
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/programmer-calculator/
+
+The programmer calculator shows every number in hexadecimal, decimal, octal and binary at the same time. It does bitwise operations and shifts and wraps results to 8, 16, 32 or 64 bits like a real CPU register.
+
+How to use it:
+1. Tap HEX, DEC, OCT or BIN to choose the base you type in.
+2. Tap QWORD to switch the word size between 64, 32, 16 and 8 bits.
+3. Type a sum such as 5 AND 3 or 1 << 4.
+4. Turn on bit toggling to flip single bits.
+
+Decimal, hex, octal and binary:
+- Decimal 10, Hex A, Octal 12, Binary 1010
+- Decimal 15, Hex F, Octal 17, Binary 1111
+- Decimal 16, Hex 10, Octal 20, Binary 10000
+- Decimal 64, Hex 40, Octal 100, Binary 1000000
+- Decimal 100, Hex 64, Octal 144, Binary 1100100
+- Decimal 127, Hex 7F, Octal 177, Binary 1111111
+- Decimal 128, Hex 80, Octal 200, Binary 10000000
+- Decimal 255, Hex FF, Octal 377, Binary 11111111
+
+### Does it work as a hex, binary and octal converter?
+Yes. Programmer mode converts between hexadecimal, decimal, octal and binary. It supports AND, OR, XOR, NOT, NAND, NOR and bit shifts. Numbers wrap to 8, 16, 32 or 64-bit words.
+
+### How are negative numbers stored?
+As two's complement. In 8 bits −1 is FF in hex, and 127 + 1 wraps round to −128.
+
+### Does >> keep the sign?
+Yes. It is an arithmetic shift, so −16 >> 2 gives −4.
+
+## 8085, 8086 and Z80 flag calculator
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/8085-8086-z80-flag-calculator/
+
+Pick a processor and an instruction, type the operands in hex and this toolkit shows the result, every flag and the reason each flag is set or cleared. It also converts hex, decimal, binary, octal, BCD and ASCII.
+
+How to use it:
+1. Choose 8085, 8086, Z80 or Generic.
+2. Pick the instruction and type A and the operand in hex.
+3. Set the carry or auxiliary carry first if the instruction uses it.
+4. Tap a flag to read why it has that value, or open the bit-level view to follow the carries.
+
+Worked examples:
+- CPU 8085, Instruction ADD: 3AH + C6H, Result 00H, Flags S=0 Z=1 AC=1 P=1 CY=1
+- CPU 8085, Instruction SUB: 05H − 06H, Result FFH, Flags S=1 Z=0 AC=0 P=1 CY=1
+- CPU 8085, Instruction ANA: 0FH AND 3CH, Result 0CH, Flags S=0 Z=0 AC=1 P=1 CY=0
+- CPU 8085, Instruction DAA: 7DH, Result 83H, Flags S=1 Z=0 AC=1 P=0 CY=0
+- CPU 8086, Instruction ADD: 7FH + 01H, Result 80H, Flags OF=1 SF=1 ZF=0 AF=1 PF=0 CF=0
+- CPU Z80, Instruction SUB: 80H − 01H, Result 7FH, Flags S=0 Z=0 H=1 P/V=1 N=1 C=0
+
+### How do I check the 8085 flags for an instruction?
+Open Processor toolkit, choose 8085 and pick the instruction, for example ADD or SUB. Type A and the operand in hex and set CY or AC if needed. It shows the result and lights up the S, Z, AC, P and CY flags with the flag register value.
+
+### What does DAA do?
+DAA turns the result of adding two packed BCD numbers back into BCD. For example 38H + 45H gives 7DH, and DAA changes it to 83H, the decimal answer to 38 + 45.
+
+### Which flags does ANA change on the 8085?
+S, Z and P follow the result, CY is cleared and AC is always set to 1. The older 8080 worked out AC from bit 3 of the operands instead.
+
+## Date calculator: days between dates
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/date-calculator/
+
+This date calculator counts the days, weeks, months, years and working days between two dates. It can also add time to a date or take it away.
+
+How to use it:
+1. Pick the From and To dates.
+2. Tick "Include the end date" if both days should count.
+3. Open "Add or subtract" to move a date by years, months, weeks or days, or by working days only.
+
+Examples:
+- 1 January 2026 to 25 December 2026 = 358 days
+- 1 January 2028 to 1 January 2029 (leap year) = 366 days
+- 31 January 2026 + 1 month = Saturday, 28 February 2026
+- 1 January 2026 + 10 working days = Thursday, 15 January 2026
+
+### How do I count the days between two dates?
+Open Date calculation and pick the From and To dates. The calculator shows total days, weeks, months, years and working days from Monday to Friday. You can also type from 1 jan 2026 to 25 dec 2026 in Smart add.
+
+### Are public holidays left out of working days?
+No. Working days are Monday to Friday. Public holidays differ by place, so take them off yourself.
+
+### What is 31 January plus one month?
+It is the last day of February: Saturday, 28 February 2026. When a month is too short, the calculator uses its last day.
+
+## Currency converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/currency-converter/
+
+Convert money between 42 currencies. Rates come from ExchangeRate-API when you are online, and you can type your own rate in Settings.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same amount in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Currencies you can convert: US dollar (USD); Indian rupee (INR); Euro (EUR); British pound (GBP); Japanese yen (JPY); Chinese yuan (CNY); Australian dollar (AUD); Canadian dollar (CAD); Swiss franc (CHF); Singapore dollar (SGD); UAE dirham (AED); Saudi riyal (SAR); Qatari riyal (QAR); Kuwaiti dinar (KWD); Omani rial (OMR); Bahraini dinar (BHD); Bangladeshi taka (BDT); Nepalese rupee (NPR); Pakistani rupee (PKR); Sri Lankan rupee (LKR); Bhutanese ngultrum (BTN); Myanmar kyat (MMK); Hong Kong dollar (HKD); South Korean won (KRW); Thai baht (THB); Malaysian ringgit (MYR); Indonesian rupiah (IDR); Philippine peso (PHP); Vietnamese dong (VND); Russian ruble (RUB); Turkish lira (TRY); Brazilian real (BRL); Mexican peso (MXN); South African rand (ZAR); Nigerian naira (NGN); Kenyan shilling (KES); Egyptian pound (EGP); New Zealand dollar (NZD); Swedish krona (SEK); Norwegian krone (NOK); Danish krone (DKK); Polish zloty (PLN)
+
+### Are the currency rates live?
+When you're online the rates come from ExchangeRate-API and are saved for later. Offline it uses the last saved or built-in rates. You can also type your own rate in Settings.
+
+### Can I add amounts in different currencies?
+Yes. Open the Calculate tab, or type a sum such as ₹500 + $20 + 15 eur in inr in Smart add.
+
+### Will my bank give me the same rate?
+Usually not. These are reference rates. Banks and card companies add their own margin or fee.
+
+## Volume converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/volume-converter/
+
+Convert litres, millilitres, cups, spoons, pints and gallons. US and UK gallons are different sizes: a US gallon is 3.7854118 L and a UK gallon is 4.54609 L.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same volume in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common volume conversions:
+- 1 gal = 3.7854118 L
+- 1 gal UK = 4.54609 L
+- 1 L = 0.26417205 gal
+- 1 cup = 236.58824 mL
+- 1 tbsp = 14.786765 mL
+- 1 tsp = 4.9289216 mL
+- 1 fl oz = 29.57353 mL
+- 1 pt UK = 568.26125 mL
+- 1 m³ = 1,000 L
+- 1 ft³ = 28.316847 L
+
+### How many litres are in a gallon?
+A US gallon is 3.785411784 L. A UK (imperial) gallon is 4.54609 L, about 20% bigger.
+
+### How many millilitres are in a cup?
+A US cup is 236.588 mL. It holds 16 US tablespoons.
+
+### Is a millilitre the same as a cubic centimetre?
+Yes. 1 mL is exactly 1 cm³, often written as 1 cc.
+
+## Length converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/length-converter/
+
+Convert between metric and imperial lengths. One inch is exactly 2.54 cm, one foot is 30.48 cm and one mile is 1.609344 km.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same length in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units. One field can hold two units, such as 4 ft 5 in.
+
+Common length conversions:
+- 1 in = 2.54 cm
+- 1 cm = 0.39370079 in
+- 1 ft = 30.48 cm
+- 1 m = 3.2808399 ft
+- 1 yd = 0.9144 m
+- 1 mi = 1.609344 km
+- 1 km = 0.62137119 mi
+- 1 nmi = 1.852 km
+- 100 cm = 39.370079 in
+- 6 ft = 1.8288 m
+
+### How many centimetres are in an inch?
+One inch is exactly 2.54 cm. To change inches to centimetres, multiply by 2.54.
+
+### How do I convert feet and inches to centimetres?
+Multiply the feet by 30.48 and the inches by 2.54, then add them. For example 5 ft 9 in is 175.26 cm.
+
+### How do I add feet and inches?
+Open the Calculate tab, type the feet, tap "+ in" and type the inches. Then press + for the next length. For example 4 ft 5 in + 5 ft 3 in is 9 ft 8 in.
+
+### How many kilometres are in a mile?
+One mile is 1.609344 km. One kilometre is about 0.62137 mi.
+
+## Weight and mass converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/weight-converter/
+
+Convert kilograms, pounds, ounces, stone and Indian units such as tola and quintal. One kilogram is about 2.20462 lb and one pound is exactly 0.45359237 kg.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same weight in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units. One field can hold two units, such as 5 lb 3 oz.
+
+Common weight conversions:
+- 1 kg = 2.2046226 lb
+- 1 lb = 0.45359237 kg
+- 1 oz = 28.349523 g
+- 1 st = 6.3502932 kg
+- 1 tola = 11.663804 g
+- 1 q = 100 kg
+- 1 t = 1,000 kg
+- 1 ct = 0.2 g
+- 1 ton US = 907.18474 kg
+- 1 ton UK = 1,016.0469 kg
+
+### How many pounds are in a kilogram?
+1 kg is about 2.20462 lb. To change kilograms to pounds, multiply by 2.20462.
+
+### How many grams are in a tola?
+1 tola is about 11.6638 g. So 10 tola is about 116.638 g.
+
+### How many kilograms are in a quintal?
+1 quintal is 100 kg. Ten quintals make one metric tonne.
+
+## Temperature converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/temperature-converter/
+
+Convert Celsius, Fahrenheit, Kelvin and Rankine. To change Celsius to Fahrenheit, multiply by 9/5 and add 32, so 100 °C is 212 °F.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same temperature in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common temperature conversions:
+- −40 °C = −40 °F
+- 0 °C = 32 °F
+- 20 °C = 68 °F
+- 37 °C = 98.6 °F
+- 100 °C = 212 °F
+- 0 °F = −17.777778 °C
+- 68 °F = 20 °C
+- 0 °C = 273.15 K
+- 0 K = −273.15 °C
+
+Formulas: °F = °C × 9/5 + 32; °C = (°F − 32) × 5/9; K = °C + 273.15; °C = K − 273.15; K = (°F − 32) × 5/9 + 273.15; °R = (°C + 273.15) × 9/5
+
+### How do I convert Celsius to Fahrenheit?
+Multiply by 9/5 and add 32. For example 37 °C × 9/5 + 32 = 98.6 °F.
+
+### At what temperature are Celsius and Fahrenheit the same?
+At −40. −40 °C is −40 °F.
+
+### What is absolute zero?
+It is 0 K, the lowest possible temperature. That is −273.15 °C or −459.67 °F.
+
+## Energy converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/energy-converter/
+
+Convert joules, calories, kilowatt-hours and BTU. One food calorie (kcal) is 4,184 J and one kilowatt-hour is 3.6 million joules.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same energy in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common energy conversions:
+- 1 kcal = 4.184 kJ
+- 1 kJ = 0.23900574 kcal
+- 1 cal = 4.184 J
+- 1 kWh = 3,600 kJ
+- 1 kWh = 860.42065 kcal
+- 1 kWh = 3,412.1416 BTU
+- 1 BTU = 1,055.0559 J
+- 1 ft·lb = 1.3558179 J
+- 1 Wh = 3,600 J
+
+### How many kilojoules are in a food calorie?
+1 food calorie (kcal) is 4.184 kJ. So 2,000 kcal is 8,368 kJ.
+
+### What is one unit of electricity?
+On most electricity bills one unit is 1 kilowatt-hour (kWh), which is 3,600 kJ. A 1,000 watt heater uses that in one hour.
+
+### Are calories and food calories the same?
+No. The calorie on food labels is a kilocalorie (kcal), which is 1,000 small calories.
+
+## Area converter with Assam bigha, katha and lessa
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/area-converter/
+
+Convert square feet, square metres, acres and hectares, and the land units used in Assam. One Assam bigha is 14,400 ft², which is 5 katha or 100 lessa.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same area in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units. One field can hold two units, such as 3 bigha 2 katha.
+
+Common area conversions:
+- 1 bigha = 14,400 ft²
+- 1 bigha = 1,337.8038 m²
+- 1 katha = 2,880 ft²
+- 1 lessa = 144 ft²
+- 1 ac = 3.025 bigha
+- 1 ac = 43,560 ft²
+- 1 ha = 2.4710538 ac
+- 1 ha = 7.4749378 bigha
+- 1 m² = 10.76391 ft²
+- 1 km² = 100 ha
+
+### How many square feet are in one bigha in Assam?
+In Assam 1 bigha is 14,400 square feet, about 1,337.8 square metres. 1 bigha equals 5 katha and 1 katha equals 20 lessa. One acre is about 3.025 Assam bigha.
+
+### Is a bigha the same size everywhere?
+No. Its size changes from state to state in India and in nearby countries. This converter uses the Assam bigha of 14,400 square feet, so check your local size before using it elsewhere.
+
+### How many acres are in a hectare?
+1 hectare is about 2.4711 ac. It is also 10,000 square metres.
+
+## Speed converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/speed-converter/
+
+Convert km/h, mph, metres per second and knots. 100 km/h is about 62.137 mph and 60 mph is about 96.561 km/h.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same speed in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common speed conversions:
+- 1 mph = 1.609344 km/h
+- 1 km/h = 0.62137119 mph
+- 100 km/h = 62.137119 mph
+- 1 m/s = 3.6 km/h
+- 1 kn = 1.852 km/h
+- 1 ft/s = 0.3048 m/s
+- 1 Mach = 1,225.044 km/h
+- 60 mph = 96.56064 km/h
+
+### How do I convert km/h to mph?
+Multiply by 0.621371. For example 80 km/h is about 49.71 mph.
+
+### How do I convert m/s to km/h?
+Multiply by 3.6. For example 10 m/s is 36 km/h.
+
+### How fast is a knot?
+One knot is one nautical mile per hour, which is 1.852 km/h.
+
+## Time converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/time-converter/
+
+Convert seconds, minutes, hours, days, weeks, months and years. A day has 86,400 seconds and a week has 168 hours.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same time in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units. One field can hold two units, such as 2 h 15 min.
+
+Common time conversions:
+- 1 h = 3,600 s
+- 1 d = 1,440 min
+- 1 d = 86,400 s
+- 1 wk = 168 h
+- 1 yr = 365 d
+- 1 yr = 8,760 h
+- 1 mo = 30.416667 d
+- 1 decade = 3,650 d
+- 90 min = 1.5 h
+
+### How many seconds are in a day?
+86,400. That is 24 hours × 60 minutes × 60 seconds.
+
+### How long is a month in this converter?
+One twelfth of a 365-day year, about 30.417 days. For real calendar months use the date calculator.
+
+### How do I turn minutes into hours and minutes?
+Divide by 60. The whole part is hours and the rest is minutes, so 200 minutes is 3 h 20 min. Smart add shows this breakdown for any duration.
+
+## Power converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/power-converter/
+
+Convert watts, kilowatts and horsepower. One mechanical horsepower is about 745.7 W and one kilowatt is about 1.341 hp.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same power in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common power conversions:
+- 1 hp = 0.74569987 kW
+- 1 kW = 1.3410221 hp
+- 1 PS = 0.73549875 kW
+- 1 kW = 1.3596216 PS
+- 1 MW = 1,000 kW
+- 100 hp = 74.569987 kW
+- 1 kcal/h = 1.163 W
+- 1 BTU/min = 17.584264 W
+
+### How many kilowatts are in one horsepower?
+One mechanical horsepower (hp) is about 0.7457 kW. One metric horsepower (PS) is about 0.7355 kW.
+
+### What is the difference between kW and kWh?
+A kilowatt (kW) is a rate of using energy. A kilowatt-hour (kWh) is an amount of energy: 1 kW running for one hour.
+
+### Are hp and PS the same?
+Not quite. PS is metric horsepower and is about 1.4% smaller: 1 hp is 1.0139 PS.
+
+## Data size converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/data-converter/
+
+Convert bits, bytes, megabytes, gigabytes and terabytes. 1 GB is 1,000 MB, while the binary 1 GiB is 1,024 MiB.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same data size in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common data size conversions:
+- 1 B = 8 bit
+- 1 GB = 1,000 MB
+- 1 GiB = 1,024 MiB
+- 1 GiB = 1.0737418 GB
+- 1 TB = 1,000 GB
+- 1 TB = 931.32257 GiB
+- 1 MB = 8 Mb
+- 100 Mb = 12.5 MB
+
+### Is 1 GB 1,000 MB or 1,024 MB?
+1 GB is 1,000 MB. The size with 1,024 steps is the gibibyte: 1 GiB is 1,024 MiB. Some software writes GB when it means GiB.
+
+### Why does a 1 TB drive show about 931 GB?
+The maker counts 1 TB as 1,000 GB. Windows counts in GiB but labels it GB, and 1 TB is 931.32 GiB.
+
+### How do I convert Mbps to MB per second?
+Divide by 8, because a byte has 8 bits. A 100 Mbps connection can move at most 12.5 MB each second.
+
+## Pressure converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/pressure-converter/
+
+Convert psi, bar, pascals, atmospheres and mmHg. One bar is about 14.5038 psi and one standard atmosphere is 101.325 kPa.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same pressure in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common pressure conversions:
+- 1 bar = 14.503774 psi
+- 1 psi = 6.8947573 kPa
+- 32 psi = 2.2063223 bar
+- 1 atm = 101.325 kPa
+- 1 atm = 14.695949 psi
+- 1 atm = 760 torr
+- 1 bar = 100 kPa
+- 1 inHg = 33.863886 hPa
+- 1 hPa = 1 mbar
+
+### How do I convert psi to bar?
+Divide by 14.5038. For example 32 psi, a common tyre pressure, is about 2.206 bar.
+
+### What is normal air pressure at sea level?
+One standard atmosphere: 1,013.25 hPa, 1.01325 bar or about 14.7 psi.
+
+### Are hPa and mbar the same?
+Yes. 1 hectopascal is exactly 1 millibar. Weather reports use both names.
+
+## Angle converter
+
+https://mdrajaulkarim.github.io/All-in-One-Calculator/angle-converter/
+
+Convert degrees, radians, gradians, arcminutes, arcseconds and turns. A full circle is 360 degrees, 2π radians or 400 gradians, so one radian is about 57.2958°.
+
+How to use it:
+1. Type a number in the top box and pick its unit.
+2. Pick the unit you want in the box below. The answer shows as you type.
+3. Open "Show all formats" to see the same angle in every unit at once.
+4. Use the Calculate tab to add, subtract, multiply or divide values in different units.
+
+Common angle conversions:
+- 30° = 0.52359878 rad
+- 45° = 0.78539816 rad
+- 60° = 1.0471976 rad
+- 90° = 1.5707963 rad
+- 180° = 3.1415927 rad
+- 1 rad = 57.29578°
+- 1 turn = 360°
+- 100 grad = 90°
+- 1° = 60′
+- 1° = 3,600″
+
+### How do I convert degrees to radians?
+Multiply by π and divide by 180. For example 90° is π/2, about 1.5708 rad.
+
+### How many degrees are in one radian?
+180 divided by π, which is about 57.29578 degrees.
+
+### What is an arcminute?
+One sixtieth of a degree. An arcsecond is one sixtieth of an arcminute, so a degree has 3,600 arcseconds.
+
+© 2027 All copyright belongs to IndiProtoHub LLP
